@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAHA SOLTANI</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#050505;
+color:#fff;
+font-family:Tahoma,Arial,sans-serif;
+text-align:center;
+}
+header{
+padding:25px;
+border-bottom:1px solid #c9a449;
+}
+.logo{
+color:#d4af37;
+font-size:27px;
+font-weight:bold;
+letter-spacing:3px;
+}
+.hero{
+padding:100px 20px;
+}
+.hero h1{
+font-size:42px;
+color:#d4af37;
+}
+.hero p{
+color:#ccc;
+font-size:17px;
+line-height:2;
+}
+button{
+background:#d4af37;
+color:#080808;
+border:0;
+padding:12px 25px;
+border-radius:8px;
+font-size:15px;
+font-weight:bold;
+cursor:pointer;
+}
+section{
+max-width:750px;
+margin:30px auto;
+padding:30px 20px;
+border:1px solid #292929;
+border-radius:15px;
+background:#0d0d0d;
+}
+h2{color:#d4af37}
+p{color:#bbb;line-height:2}
+footer{
+padding:25px;
+color:#888;
+border-top:1px solid #333;
+}
+a{color:#d4af37}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">TAHA SOLTANI</div>
+</header>
+
+<div class="hero">
+<h1 id="title">سلام، من طاها هستم</h1>
+<p id="welcome">به وب‌سایت شخصی من خوش آمدید</p>
+<button onclick="changeLanguage()" id="lang">English</button>
+</div>
+
+<section>
+<h2 id="aboutTitle">درباره من</h2>
+<p id="aboutText">
+من به تکنولوژی، بازی و دنیای اینترنت علاقه دارم.
+</p>
+</section>
+
+<section>
+<h2 id="interestTitle">علاقه‌مندی‌ها</h2>
+<p id="interestText">
+گیمینگ | تکنولوژی | طراحی سایت
+</p>
+</section>
+
+<section<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAHA SOLTANI</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#080808;
+color:#fff;
+font-family:Tahoma,Arial,sans-serif;
+}
+header{
+padding:25px;
+text-align:center;
+border-bottom:1px solid #b89543;
+}
+.logo{
+color:#d8b45a;
+font-size:27px;
+font-weight:bold;
+letter-spacing:3px;
+}
+nav{margin-top:20px}
+button{
+background:#d8b45a;
+color:#080808;
+border:0;
+padding:10px 20px;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+.hero{
+text-align:center;
+padding:100px 20px;
+}
+.hero h1{
+font-size:42px;
+color:#d8b45a;
+}
+.hero p{
+color:#bbb;
+line-height:2;
+}
+section{
+max-width:750px;
+margin:30px auto;
+padding:30px 20px;
+text-align:center;
+}
+h2{color:#d8b45a}
+footer{
+text-align:center;
+padding:30px;
+color:#888;
+border-top:1px solid #333;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">TAHA SOLTANI</div>
+<nav>
+<button onclick="changeLanguage()" id="langBtn">English</button>
+</nav>
+</header>
+
+<div class="hero">
+<h1 id="title">به دنیای من خوش آمدی</h1>
+<p id="intro">من طاها سلطانی هستم. اینجا فضای شخصی من در دنیای اینترنت است.</p>
+</div>
+
+<section>
+<h2 id="aboutTitle">درباره من</h2>
+<p id="aboutText">به وب‌سایت رسمی من خوش آمدید. این صفحه برای معرفی من، علایق و فعالیت‌هایم ساخته شده است.</p>
+</section>
+
+<section>
+<h2 id="interestTitle">علاقه‌مندی‌ها</h2>
+<p id="interestText">تکنولوژی، خلاقیت، بازی و یادگیری چیزهای جدید.</p>
+</section>
+
+<footer>
+TAHA SOLTANI © 2026
+</footer>
+
+<script>
+let english=false;
+
+function changeLanguage(){
+english=!english;
+
+document.documentElement.lang=english?"en":"fa";
+document.documentElement.dir=english?"ltr":"rtl";
+
+document.getElementById("langBtn").innerText=english?"فارسی":"English";
+document.getElementById("title").innerText=english?"WELCOME TO MY WORLD":"به دنیای من خوش آمدی";
+document.getElementById("intro").innerText=english?"I'm Taha Soltani. This is my personal space on the internet.":"من طاها سلطانی هستم. اینجا فضای شخصی من در دنیای اینترنت است.";
+document.getElementById("aboutTitle").innerText=english?"ABOUT ME":"درباره من";
+document.getElementById("aboutText").innerText=english?"Welcome to my official website. This is where I share my interests and activities.":"به وب‌سایت رسمی من خوش آمدید. این صفحه برای معرفی من، علایق و فعالیت‌هایم ساخته شده است.";
+document.getElementById("interestTitle").innerText=english?"MY INTERESTS":"علاقه‌مندی‌ها";
+document.getElementById("interestText").innerText=english?"Technology, creativity, gaming and learning new things.":"تکنولوژی، خلاقیت، بازی و یادگیری چیزهای جدید.";
+}
+</script>
+
+</body>
+</html>
